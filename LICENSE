@@ -1,0 +1,108 @@
+MOEINIT VIDEO PLAYER
+PERSONAL USE LICENSE (MH-PUL 1.0)
+
+Copyright (c) 2027 Moein Heshmati.
+All Rights Reserved.
+
+Project: MOEINIT Video Player
+
+Developer: Moein Heshmati
+
+---
+
+### 1. OWNERSHIP AND COPYRIGHT
+
+MOEINIT Video Player, including its original source code, application design, original graphics, documentation, and other original materials, is the intellectual property of Moein Heshmati and is protected by applicable copyright and intellectual property laws.
+
+All rights not expressly granted under this license are reserved by the copyright holder.
+
+### 2. PERMITTED USE
+
+Subject to the terms of this license, users are granted limited, non-exclusive, non-transferable permission to:
+
+- View and inspect the project's source code.
+- Download and run the software for personal use.
+- Use the software for personal learning and educational purposes.
+- Study the source code for non-commercial educational purposes.
+- Make local modifications for personal and educational use only.
+
+This license does not transfer ownership or copyright to any user.
+
+### 3. PROHIBITED ACTIVITIES
+
+Without prior written permission from the copyright holder, users are NOT permitted to:
+
+- Copy and republish the project's source code outside the permissions granted by this license.
+- Redistribute or publicly release the original or modified versions of the project.
+- Publish the project or its copies in other repositories or platforms.
+- Sell, sublicense, rent, or commercially distribute the software.
+- Use the original project or its source code for commercial purposes.
+- Claim authorship, ownership, or original development of this project.
+- Remove, modify, or conceal copyright and ownership notices.
+- Use the project's original branding, name, or identity in a way that falsely suggests ownership or official affiliation.
+
+### 4. MODIFICATIONS AND DERIVATIVE WORKS
+
+Users may modify their local copy of the software for personal and educational purposes.
+
+However, publishing, distributing, selling, or making modified versions publicly available without prior written permission is prohibited, except where applicable law or overriding platform terms provide otherwise.
+
+All original copyright notices must remain intact.
+
+### 5. GITHUB PLATFORM TERMS
+
+This license does not override GitHub's Terms of Service.
+
+By making this repository public, the copyright holder acknowledges the permissions granted to GitHub and its users under the applicable GitHub Terms of Service, including permissions related to viewing and forking public repositories.
+
+Any use beyond those platform permissions must comply with this license or a separate written authorization.
+
+### 6. THIRD-PARTY SOFTWARE AND DEPENDENCIES
+
+This project uses third-party technologies and libraries, including but not limited to:
+
+- Python
+- PySide6
+- Qt Framework
+- Qt Multimedia
+
+Third-party components remain subject to their respective licenses and copyright terms.
+
+Nothing in this license is intended to restrict rights independently granted by third-party licenses.
+
+This license applies only to original materials owned by Moein Heshmati.
+
+### 7. NO WARRANTY
+
+The software is provided "AS IS", without warranties of any kind, express or implied, including but not limited to warranties of merchantability, fitness for a particular purpose, and non-infringement, to the extent permitted by applicable law.
+
+The copyright holder does not guarantee that the software will be error-free, uninterrupted, or suitable for every purpose.
+
+### 8. TERMINATION
+
+Any permission granted under this license may terminate if a user materially violates its terms, subject to applicable law and any required legal procedures.
+
+Upon termination, the user must cease activities that are no longer authorized under this license.
+
+### 9. COMMERCIAL LICENSING AND PERMISSIONS
+
+Requests for commercial use, redistribution, publication of modified versions, or other permissions must be submitted in writing to the copyright holder.
+
+Copyright Holder: Moein Heshmati
+
+### 10. APPLICABLE LAW
+
+This license is subject to applicable copyright laws and mandatory legal provisions governing the relevant use.
+
+If any provision is found unenforceable, the remaining provisions shall remain effective to the extent permitted by applicable law.
+
+---
+
+MOEINIT VIDEO PLAYER
+
+Copyright (c) 2027 Moein Heshmati.
+All Rights Reserved.
+
+Thank you for respecting the developer's work.
+
+Developed with passion by Moein Heshmati.
